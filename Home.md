@@ -1,10 +1,8 @@
-#summary Wiki start page.
-
-The !PicoBlaze Library `L_PicoBlaze` contains hardware modules as well as assembler routines.
+The PicoBlaze Library `L_PicoBlaze` contains hardware modules as well as assembler routines.
 
 Main features of the hardware components:
   * [Package VHDL auxiliary package]
-    * !PicoBlaze related constants, records and types
+    * PicoBlaze related constants, records and types
     * Functions to define a generic PortID to register mapping
     * Functions for semi-automated bus wiring
     * Functions to write debug information for simulators and !ChipScope to disk
