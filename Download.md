@@ -1,4 +1,4 @@
-You can [download][download] **The PicoBlaze-Library** as a zip-file (latest 'master' branch) or clone it with `git` from GitHub. GitHub offers HTTPS and SSH as transfer protocols.
+You can [download][download] **The PicoBlaze-Library** as a zip-file or clone it with `git`. GitHub offers HTTPS and SSH as transfer protocols.
 
  [download]: https://github.com/Paebbels/PicoBlaze-Library/archive/master.zip
 
@@ -6,20 +6,28 @@ You can [download][download] **The PicoBlaze-Library** as a zip-file (latest 'ma
 
  [pb_lib]: https://github.com/Paebbels/PicoBlaze-Library
 
-## Download the library with `git clone`
+## Downloading the library with `git clone`
 
-Clone the repository to your local computer's disk. The following commands create a git folder an your disk and clone the repository into the folder 'L_PicoBlaze':
+The following commands create a `/git/L_PicoBlaze/` folder and clone the repository onto your local computer's disk.
 
-For SSH protocol use the URL `ssh://git@github.com:Paebbels/PicoBlaze-Library.git` or command
-line instruction:
+##### Linux:
 
     cd <GitRoot>
+    mkdir -p lib/L_PicoBlaze/
+
+##### Windows (PowerShell):
+
+    cd <GitRoot>
+    mkdir lib\L_PicoBlaze
+
+For **SSH protocol** use the URL `ssh://git@github.com:Paebbels/PicoBlaze-Library.git` or command
+line instruction:
+
     git clone --recursive ssh://git@github.com:Paebbels/PicoBlaze-Library.git L_PicoBlaze
 
-For HTTPS protocol use the URL `https://github.com/Paebbels/PicoBlaze-Library.git` or command
+For **HTTPS protocol** use the URL `https://github.com/Paebbels/PicoBlaze-Library.git` or command
 line instruction:
 
-    cd <GitRoot>
     git clone --recursive https://github.com/Paebbels/PicoBlaze-Library.git L_PicoBlaze
 
 See the [Cloning a Repository](https://help.github.com/articles/cloning-a-repository/) for more details.
@@ -27,4 +35,4 @@ See the [Cloning a Repository](https://help.github.com/articles/cloning-a-reposi
 
 ## Download the library as a archive from GitHub
 
-You can select a [zip-file][download] (latest 'master' branch) on the main page and download it.
+You can also select a [zip-file][download] (latest 'master' branch) on the main page and download it.
