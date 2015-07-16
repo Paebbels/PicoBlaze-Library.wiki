@@ -1,23 +1,29 @@
 Navigation
 ===========================================
 
- - [PicoBlaze-Library](home)
- - [Requirements](requirements)
- - [Download](download)
- - [Installation](installation)
- - [Change Log](changes)
- - [License (Apache 2.0)](#license)
- - Hardware
-	- [VHDL Package](package)
-	- Devices
-		- [InterruptController](#pb_interruptcontroller)
-	- Adapter
-		- [Generic AddressDecoder](#pb_addressbecoder)
+ - [PicoBlaze-Library](Home)
+ - [Requirements](Requirements)
+ - [Download](Download)
+ - [Installation](Installation)
+ - [Change Log](Changes)
+ - [License (Apache 2.0)](License)
+ - Hardware:
+	- [VHDL Package](Package_PB)
+	- [Device Description Package](Package_Devices)
+	- Devices:
+		- [Instruction ROM](pb_InstructionROM_Device)
+		- [InterruptController](pb_InterruptController_Device)
+		- [General Purpose I/O (GPIO)](pb_GPIO_Device)
+		- [Bit Banging I/O (BBIO)](pb_BitBangingIO_Device)
+		- [Multiplier 8/16/24/32 bit](pb_Multiplier_Device)
+		- [Divider 8/16/24/32 bit](pb_Divider_Device)
+		- [Scaler 8/16/24/32/40 bit](pb_Scaler_Device)
+		- [BCD Converter 24 bit](pb_ConverterBCD_Device)
+		- [UART](pb_UART_Device)
 	- Wrapper
-		- [General Purpose I/O (GPIO)](#gpiowrapper)
-		- [Bit Banging I/O (BBIO)](#bbiowrapper)
+		- [UART](pb_UART_Wrapper)
 	- Miscellaneous
-		- [AddressDecoder](#pb_addressdecoder)
+		- [AddressDecoder](pb_addressdecoder)
  - Software
 	- [RegisterNames.psm](registernames)
 	- [Libraries](libraries)

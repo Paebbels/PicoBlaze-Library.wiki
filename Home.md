@@ -1,6 +1,6 @@
 The PicoBlaze-Library `L_PicoBlaze` contains hardware modules as well as assembler routines.
 
-Main features of the hardware components:
+## Main features of the hardware components:
 
  - [auxiliary package](package)
 	 - PicoBlaze related constants, records and types
@@ -24,18 +24,19 @@ Main features of the hardware components:
 	 - Xilinx Dynamic Reconfiguration Port (DRP)
 	 - ...
 
-Main features of the software stack:
+## Main features of the software stack:
 
  - Core system
-	- predefined [RegisterNames register names] and calling conventions
+	- predefined [register names](registernames) and calling conventions
 	- ROM switching, if multiple ROM [pages](pages) are used (up to 32k instructions)
  - Libraries:
 	- [Stack](libstack) functions: push, pop, top, ...
 	- [Delay](libsleep100mhz) functions: sleep from nanoseconds to seconds
 	- [Co-routines](libthread) (lightweight threads)
  - I/O routines to communicate with the hardware modules:
-	- I²C 
+	- I²C
 	- SPI
+	- OneWire (OW)
 	- LCD
 	- UART
  - Device routines implement special protocols like:
@@ -43,4 +44,3 @@ Main features of the software stack:
 	- PCA9548 (I²C switch)
 	- SI570 (external, programmable clock source)
 	- 7-Series GTX transceiver
-	- 
