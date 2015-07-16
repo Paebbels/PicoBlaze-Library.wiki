@@ -2,7 +2,7 @@ The PicoBlaze-Library `L_PicoBlaze` contains hardware modules as well as assembl
 
 Main features of the hardware components:
 
- - [auxiliary package](#package-vhdl)
+ - [auxiliary package](package)
 	 - PicoBlaze related constants, records and types
 	 - Functions to define a generic PortID to register mapping
 	 - Functions for semi-automated bus wiring
@@ -28,11 +28,11 @@ Main features of the software stack:
 
  - Core system
 	- predefined [RegisterNames register names] and calling conventions
-	- ROM switching, if multiple ROM [pages](#pages) are used (up to 32k instructions)
+	- ROM switching, if multiple ROM [pages](pages) are used (up to 32k instructions)
  - Libraries:
-	- [Stack](#libstack) functions: push, pop, top, ...
-	- [Delay](#libsleep100mhz) functions: sleep from nanoseconds to seconds
-	- [Co-routines](#libthread) (lightweight threads)
+	- [Stack](libstack) functions: push, pop, top, ...
+	- [Delay](libsleep100mhz) functions: sleep from nanoseconds to seconds
+	- [Co-routines](libthread) (lightweight threads)
  - I/O routines to communicate with the hardware modules:
 	- I²C 
 	- SPI
