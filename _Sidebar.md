@@ -1,8 +1,8 @@
 #### Navigation
 
  - [The PicoBlaze-Library](Home)
- - [Requirements](Requirements)
- - [Dependencies](Dependencies)
+ - [Requirements](Requirements#common-requirements)
+ - [Dependencies](Requirements#dependencies)
  - [Download](Download)
  - [Installation](Installation)
  - [Change Log](Changes)
