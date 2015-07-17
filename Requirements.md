@@ -56,7 +56,6 @@ The [Open PicoBlaze Assembler][opbasm] is a free platform independent Assembler 
 
  [python]:   https://www.python.org/downloads/
  [colorama]: https://pypi.python.org/pypi/colorama
- [opbasm]:   https://github.com/kevinpt/opbasm
 
 ##### Additional Requirements on Linux:
  - m4 macro pre-processor

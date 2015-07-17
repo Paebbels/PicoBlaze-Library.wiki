@@ -28,20 +28,23 @@ The latest `master` branch can be downloaded as a [zip-file][download] on the re
 
 ## Downloading the library with `git clone`
 
-The following commands create a `L_PicoBlaze/` folder and clone the repository onto a local computer's drive. See the [Cloning a Repository](https://help.github.com/articles/cloning-a-repository/) article on GitHub for more details.
+The following commands create a `L_PicoBlaze/` folder and clone the repository onto a local computer's drive. See the [Cloning a Repository](https://help.github.com/articles/cloning-a-repository/) article on GitHub for more details. The GitHub documentation will use the remote name `github` instead of git's default name `origin` in all references. See section [Renaming remotes](#renaming-remotes) for details.
 
 ##### Linux:
 
     cd <GitRoot>
     git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git L_PicoBlaze
+    cd L_PicoBlaze
+    git remote rename origin github
 
 ##### Windows (PowerShell):
 
     cd <GitRoot>
     git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git L_PicoBlaze
+    cd L_PicoBlaze
+    git remote rename origin github
 
-The GitHub documentation will use the remote name `github` instead of git's default name `origin` in all references. See section [Renaming remotes](#renaming-remotes) for details.
-
+**Note:** The option `--recursive` performs a recursive clone operation for all integrated [git submodules][git_submod]. An additional `git submodule init` and `git submodule update` is not needed anymore. 
 
 ## Adding the library as a git submodule into another git repo
 
