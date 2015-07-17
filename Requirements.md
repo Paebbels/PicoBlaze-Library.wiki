@@ -1,27 +1,45 @@
-------
-# Table of Content:
- 1. [Dependencies](#1-dependencies)
- 2. [Common Requirements](#2-common-requirements)
-	1. [Additional Requirements on Linux](#2-1-additional-requirements-on-linux)
-	2. [Additional Requirements on Windows](#2-2-additional-requirements-on-windows)
- 3. [Optional Tools](#3-optional-tools)
-	4. [Optional Tools for Linux](#3-1-optional-tools-for-linux)
-	5. [Optional Tools for Windows](#3-2-optional-tools-for-windows)
- 4. [See also](#4-see-also) 
+## Table of Content:
+ - [Dependencies](#dependencies)
+	1. [Pile of Cores](pile-of-cores)
+	2. [Open PicoBlaze Assembler](open-picoblaze-assembler)
+ - [Common Requirements](#common-requirements)
+	1. [Additional Requirements on Linux](#additional-requirements-on-linux)
+	2. [Additional Requirements on Windows](#additional-requirements-on-windows)
+ - [Optional Tools](#optional-tools)
+	4. [For Linux](#for-linux)
+	5. [For Windows](#for-windows)
 
 ------
 
-### 1. Dependencies
+### Dependencies
 
-The PicoBlaze Library depends on the [**PoC-Library**][poc], a platform independent HDL library, and
+The PicoBlaze Library depends on [**The PoC-Library**][poc], a platform independent HDL library, and
 the [**Open PicoBlaze Assembler**][opbasm], a free and freature rich assembler for the PicoBlaze
-processor. Both dependencies are available as GitHub repositoriesand can be downloaded via `git clone`.
-See section [Integrating PicoBlaze Library into projects](#4-integrating-picoblaze-library-into-projects)
-for more details.
+processor. Both dependencies are available as GitHub repositories and can be downloaded via by `git clone` command. Alternatively a zip-file is offered by GitHub to download the latest `master` branch.
 
- [poc]: https://github.com/VLSI-EDA/PoC
 
-### 2. Common Requirements:
+##### Pile of Cores (PoC)
+
+[The PoC-Library][poc] is used for it's common VHDL packages to extend VHDL's `std` and `IEEE` packages with addition enums, records and functions. The PicoBlaze-Library uses PoC's generic modules like FIFOs, synchronizers and arithmetic units to wrap them into PicoBlaze device or PicoBlaze accelerators. It also uses PoC's I/O modules like the I²C, OneWire or MDIO controller.
+
+
+##### Open PicoBlaze Assembler (opbasm)
+
+The [Open PicoBlaze Assembler][opbasm] is a free platform independent Assembler for the PicoBlaze processor. It offers several additional features compared to KCPSM6.exe. The PicoBlaze-Library uses the following key features:
+
+ - optimization:
+	- unreachable code identification
+	- unreachable code removal 
+ - pragmas:
+	- user defined pragmas are used to mark code regions as functions
+ - pre-processing:
+	- opbasm supports assembler file pre-processing by m4
+
+ [poc]:      https://github.com/VLSI-EDA/PoC
+ [opbasm]:   https://github.com/kevinpt/opbasm
+
+
+### Common Requirements:
 
  - Synthesis tool chains:
      - Xilinx ISE 14.7 or
@@ -40,14 +58,14 @@ for more details.
  [colorama]: https://pypi.python.org/pypi/colorama
  [opbasm]:   https://github.com/kevinpt/opbasm
 
-##### 2.1 Additional Requirements on Linux:
+##### Additional Requirements on Linux:
  - m4 macro pre-processor
  - Debian specific:
 	- bash is configured as `/bin/sh` ([read more](https://wiki.debian.org/DashAsBinSh))  
       `dpkg-reconfigure dash`
 
 
-##### 2.2 Additional Requirements on Windows:
+##### Additional Requirements on Windows:
 
  - PowerShell 4.0 ([Windows Management Framework 4.0][wmf40])
     - Allow local script execution ([read more][execpol])  
@@ -59,26 +77,25 @@ for more details.
  [execpol]: https://technet.microsoft.com/en-us/library/hh849812.aspx
  [pscx]:    http://pscx.codeplex.com/
 
-### 3. Optional Tools:
+### Optional Tools:
 
 
-##### 3.1 Optional Tools for Linux:
+##### For Linux:
  - [Generic Colouriser][grc] (grc) &ge;1.9
-	 - *.deb package for Debian -> [http://kassiopeia.juls.savba.sk/~garabik/software/grc/](http://kassiopeia.juls.savba.sk/~garabik/software/grc/)
 	 - Git repository on GitHub -> [https://github.com/garabik/grc](https://github.com/garabik/grc)
+	 - *.deb package for Debian -> [http://kassiopeia.juls.savba.sk/~garabik/software/grc/](http://kassiopeia.juls.savba.sk/~garabik/software/grc/)
 
  [grc]:     http://kassiopeia.juls.savba.sk/~garabik/software/grc.html
 
-##### 3.2 Optional Tools for Windows:
+
+##### For Windows:
  - [posh-git][posh_git] - PowerShell integration for Git  
    Installing posh-git with PsGet package manager: `Install-Module posh-git`
  
  [posh_git]: https://github.com/dahlbyk/posh-git
  
 
-
-
-## 4. See also
+## See also
 
  - [Download](Download)
  - [Installation](Installation)
