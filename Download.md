@@ -15,8 +15,7 @@
 | SSH           | ssh://git@github.com:Paebbels/PicoBlaze-Library.git   |
 | HTTPS         | https://github.com/Paebbels/PicoBlaze-Library.git     |
 
-
-All Windows command line instructions are build for Windows PowerShell. So executing the following instructions in `cmd.exe` won't function or result in errors! PowerShell is shipped with Windows since Windows Vista. See [requirements](Requirements) on where to download or update PowerShell.  
+> All Windows command line instructions are intended for **Windows PowerShell**, if not marked otherwise. So executing the following instructions in Windows Command Prompt (`cmd.exe`) won't function or result in errors! PowerShell is shipped with Windows since Vista. See the [requirements](Requirements) wiki page on where to download or update PowerShell.
 
  [download]: https://github.com/Paebbels/PicoBlaze-Library/archive/master.zip
 
@@ -103,5 +102,5 @@ as git [submodules][git_submod] into subfolders.
 ## See also
 
  - [Requirements](Requirements)
- - [Installation](Installation)
+ - [Integration](Integration)
  - [Change Log](Changes)

@@ -98,5 +98,5 @@ The [Open PicoBlaze Assembler][opbasm] is a free platform independent Assembler 
 ## See also
 
  - [Download](Download)
- - [Installation](Installation)
+ - [Integration](Integration)
  - [Change Log](Changes)
