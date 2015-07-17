@@ -1,1 +1,1 @@
-This is an empty footer.
+[Home](Home) | [Download](Download) | [License](License)

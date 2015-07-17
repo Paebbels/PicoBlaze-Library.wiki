@@ -1,24 +1,22 @@
 ## Table of Content:
- - [Download the library as an archive from GitHub](#download-the-library-as-an-archive-from-GitHub)
+ - [Download the library as an archive from GitHub](#download-the-library-as-an-archive-from-github)
  - [Downloading the library with `git clone`](#downloading-the-library-with-git-clone)
 	1. [Linux](#linux)
-	2. [Windows (Command Prompt)](#windows-command-prompt)
-	3. [Windows (PowerShell)](#windows-powershell)
+	2. [Windows (PowerShell)](#windows-powershell)
  - [Adding the library as a git submodule into another git repo](#adding-the-library-as-a-git-submodule-into-another-git-repo)
 	1. [Linux](#linux)
-	2. [Windows (Command Prompt)](#windows-command-prompt)
-	3. [Windows (PowerShell)](#windows-powershell)
+	2. [Windows (PowerShell)](#windows-powershell)
 
 ------
-**The PicoBlaze-Library** can be downloaded as a [zip-file][download] or cloned with `git clone`. GitHub offers HTTPS and SSH as transfer protocols.
+**The PicoBlaze-Library** can be downloaded as a [zip-file][download] or cloned with `git clone`.
 
 | **Protocol**  | **URL**                                               |
 |---------------|-------------------------------------------------------|
-| SSH           | `ssh://git@github.com:Paebbels/PicoBlaze-Library.git` |
-| HTTPS         | `https://github.com/Paebbels/PicoBlaze-Library.git`   |
+| SSH           | ssh://git@github.com:Paebbels/PicoBlaze-Library.git   |
+| HTTPS         | https://github.com/Paebbels/PicoBlaze-Library.git     |
 
 
-All Windows command line instructions are build for PowerShell. So executing the following instructions in `cmd.exe` won't function or result in errors! PowerShell is shipped with Windows since Windows Vista. See [requirements](Requirements) on where to download or update PowerShell.  
+All Windows command line instructions are build for Windows PowerShell. So executing the following instructions in `cmd.exe` won't function or result in errors! PowerShell is shipped with Windows since Windows Vista. See [requirements](Requirements) on where to download or update PowerShell.  
 
  [download]: https://github.com/Paebbels/PicoBlaze-Library/archive/master.zip
 
@@ -27,6 +25,7 @@ All Windows command line instructions are build for PowerShell. So executing the
 The latest `master` branch can be downloaded as a [zip-file][download] on the repository's [main page][pb_lib].
 
  [pb_lib]: https://github.com/Paebbels/PicoBlaze-Library
+
 
 ## Downloading the library with `git clone`
 
@@ -38,12 +37,6 @@ The following commands create a `git/L_PicoBlaze/` folder and clone the reposito
     mkdir lib
     git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git lib/L_PicoBlaze
 
-##### Windows (Command Prompt):
-
-    cd <GitRoot>
-    mkdir lib
-    git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git lib\L_PicoBlaze
-
 ##### Windows (PowerShell):
 
     cd <GitRoot>
@@ -51,6 +44,7 @@ The following commands create a `git/L_PicoBlaze/` folder and clone the reposito
     git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git lib\L_PicoBlaze
 
 The GitHub documentation will use the remote name `github` instead of git's default name `origin` in all references. See section [Renaming remotes](#renaming-remotes) for details.
+
 
 ## Adding the library as a git submodule into another git repo
 
@@ -85,32 +79,6 @@ as git [submodules][git_submod] into subfolders.
     git add .gitmodules lib/opbasm
     git commit -m "Added new git submodule opbasm in 'lib/opbasm' (Open PicoBlaze Assembler)."
 
-##### Windows (Command Prompt):
-
-    cd <ProjectRoot>
-    mkdir lib
-    
-    git submodule add git@github.com:VLSI-EDA/PoC.git lib\PoC
-    cd lib\PoC
-    git remote rename origin github
-    cd ..\..
-    git add .gitmodules lib\PoC
-    git commit -m "Added new git submodule PoC in 'lib\PoC' (PoC-Library)."
-    
-    git submodule add git@github.com:Paebbels/PicoBlaze-Library.git lib\L_PicoBlaze
-    cd lib\L_PicoBlaze
-    git remote rename origin github
-    cd ..\..
-    git add .gitmodules lib\L_PicoBlaze
-    git commit -m "Added new git submodule L_PicoBlaze in 'lib\L_PicoBlaze' (PicoBalze-Library)."
-    
-    git submodule add git@github.com:Paebbels/opbasm.git lib\opbasm
-    cd lib\opbasm
-    git remote rename origin github
-    cd ..\..
-    git add .gitmodules lib\opbasm
-    git commit -m "Added new git submodule opbasm in 'lib\opbasm' (Open PicoBlaze Assembler)."
-
 ##### Windows (PowerShell):
 
     function gitsubmodule([string]$dir, [string]$url, [string]$name) {
@@ -131,7 +99,9 @@ as git [submodules][git_submod] into subfolders.
 
 [git_submod]: http://git-scm.com/book/en/v2/Git-Tools-Submodules
 
+
 ## See also
 
- - [Download](Download)
  - [Requirements](Requirements)
+ - [Installation](Installation)
+ - [Change Log](Changes)

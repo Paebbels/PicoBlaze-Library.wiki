@@ -1,7 +1,7 @@
 ## Table of Content:
  - [Dependencies](#dependencies)
-	1. [Pile of Cores](pile-of-cores)
-	2. [Open PicoBlaze Assembler](open-picoblaze-assembler)
+	1. [Pile of Cores](#pile-of-cores-poc)
+	2. [Open PicoBlaze Assembler](#open-picoblaze-assembler-opbasm)
  - [Common Requirements](#common-requirements)
 	1. [Additional Requirements on Linux](#additional-requirements-on-linux)
 	2. [Additional Requirements on Windows](#additional-requirements-on-windows)
