@@ -15,7 +15,7 @@
 
 The PicoBlaze Library depends on [**The PoC-Library**][poc], a platform independent HDL library, and
 the [**Open PicoBlaze Assembler**][opbasm], a free and freature rich assembler for the PicoBlaze
-processor. Both dependencies are available as GitHub repositories and can be downloaded via by `git clone` command. Alternatively a zip-file is offered by GitHub to download the latest `master` branch.
+processor. Both dependencies are available as GitHub repositories and can be downloaded via by `git clone` command. Alternatively, zip-files are offered by GitHub to download the latest `master` branches.
 
 
 ##### Pile of Cores (PoC)

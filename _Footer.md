@@ -1,1 +1,1 @@
-[Home](Home) | [Download](Download) | [License (Apache 2.0)](License) | [Change Log](Changes)
+[Home](Home) | [Download](Download) | [Integration](Integration) | [License (Apache 2.0)](License) | [Change Log](Changes)
