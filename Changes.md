@@ -1,6 +1,4 @@
-
-
-You can see the complete list changes in GitHubs [network view](https://github.com/Paebbels/PicoBlaze-Library/network).
+A complete list of changes can be seen in GitHub's [network view](https://github.com/Paebbels/PicoBlaze-Library/network).
 
 ## Major Releases:
 
