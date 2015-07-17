@@ -1,9 +1,6 @@
-# License
-
-The PicoBlaze-Library is licensed for free commercial and non-commercial use under the terms of the **Apache 2.0 License**.
+## The PicoBlaze-Library is licensed for free commercial and non-commercial use under the terms of the Apache 2.0 License.
 
 
-----------
 # Apache License
 
 Version 2.0, January 2004

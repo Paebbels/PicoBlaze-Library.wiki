@@ -1,16 +1,18 @@
-#summary List of changes.
-#sidebar ChangesSidebar
 
 
+You can see the complete list changes in GitHubs [network view](https://github.com/Paebbels/PicoBlaze-Library/network).
 
-== Change Log ==
+## Major Releases:
 
-You can see the complete list changes in the [https://code.google.com/p/picoblaze-library/source/list git tree]. The following list contains major releases:
+##### xx.yy.2015 - Third Release
 
+##### xx.yy.2015 - Second Release
 
-==== First release ====
-  * test
+##### xx.12.2014 - First Release
 
-==== Initial Commit ====
+ - test
 
-  * Created a Google code repository and added a .gitignore file.
+##### xx.yy.2014 - Initial Commit
+
+ - Created a Google code repository and added a .gitignore file.
+

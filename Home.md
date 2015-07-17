@@ -1,8 +1,8 @@
-The PicoBlaze-Library `L_PicoBlaze` contains hardware modules as well as assembler routines.
+**The PicoBlaze-Library** `L_PicoBlaze` contains hardware modules as well as assembler routines.
 
 ## Main features of the hardware components:
 
- - [auxiliary package](package)
+ - [auxiliary packages](Packages)
 	 - PicoBlaze related constants, records and types
 	 - Functions to define a generic PortID to register mapping
 	 - Functions for semi-automated bus wiring
@@ -12,8 +12,8 @@ The PicoBlaze-Library `L_PicoBlaze` contains hardware modules as well as assembl
 	 - A [interrupt controller](#pb_interruptcontroller) with 32 ports and per device error message handling
 	 - *TODO: Timer*
  - Accelerators:
-	 - multiplier
-	 - divider
+	 - Multiplier
+	 - Divider
 	 - ...
  - I/O devices for:
 	 - GPIO
@@ -27,12 +27,12 @@ The PicoBlaze-Library `L_PicoBlaze` contains hardware modules as well as assembl
 ## Main features of the software stack:
 
  - Core system
-	- predefined [register names](registernames) and calling conventions
-	- ROM switching, if multiple ROM [pages](pages) are used (up to 32k instructions)
+	- predefined [register names](RegisterNames) and calling conventions
+	- ROM switching, if multiple ROM [pages](Pages) are used (up to 32k instructions)
  - Libraries:
-	- [Stack](libstack) functions: push, pop, top, ...
-	- [Delay](libsleep100mhz) functions: sleep from nanoseconds to seconds
-	- [Co-routines](libthread) (lightweight threads)
+	- [Stack](lib_Stack) functions: push, pop, top, ...
+	- [Delay](lib_Sleep100MHz) functions: sleep from nanoseconds to seconds
+	- [Co-routines](lib_Thread) (lightweight threads)
  - I/O routines to communicate with the hardware modules:
 	- I²C
 	- SPI
