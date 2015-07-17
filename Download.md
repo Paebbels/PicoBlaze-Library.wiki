@@ -28,19 +28,17 @@ The latest `master` branch can be downloaded as a [zip-file][download] on the re
 
 ## Downloading the library with `git clone`
 
-The following commands create a `git/L_PicoBlaze/` folder and clone the repository onto a local computer's drive. See the [Cloning a Repository](https://help.github.com/articles/cloning-a-repository/) article on GitHub for more details.
+The following commands create a `L_PicoBlaze/` folder and clone the repository onto a local computer's drive. See the [Cloning a Repository](https://help.github.com/articles/cloning-a-repository/) article on GitHub for more details.
 
 ##### Linux:
 
     cd <GitRoot>
-    mkdir lib
-    git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git lib/L_PicoBlaze
+    git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git L_PicoBlaze
 
 ##### Windows (PowerShell):
 
     cd <GitRoot>
-    mkdir lib
-    git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git lib\L_PicoBlaze
+    git clone --recursive git@github.com:Paebbels/PicoBlaze-Library.git L_PicoBlaze
 
 The GitHub documentation will use the remote name `github` instead of git's default name `origin` in all references. See section [Renaming remotes](#renaming-remotes) for details.
 

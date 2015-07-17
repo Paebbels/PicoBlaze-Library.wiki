@@ -45,6 +45,5 @@
 
 Links:
 
- - Link to [PoC](https://github.com/VLSI-EDA/PoC)
- - Link to [VLSI-EDA](https://github.com/VLSI-EDA)
+ - [Pile of Cores (PoC)](https://github.com/VLSI-EDA/PoC)
  - [Open PicoBlaze Assembler](https://github.com/kevinpt/opbasm)

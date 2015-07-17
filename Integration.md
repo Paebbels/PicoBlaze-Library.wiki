@@ -64,6 +64,4 @@ Compiling needed IPCores from L_PicoBlaze for a KC705 board:
 
  - [Download](Download)
  - [Requirements](Requirements)
- - [Installation](Installation)
  - [Change Log](Changes)
-
