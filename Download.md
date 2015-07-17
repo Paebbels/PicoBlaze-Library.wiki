@@ -6,7 +6,7 @@ You can [download][download] **The PicoBlaze-Library** as a zip-file or clone it
 
  [pb_lib]: https://github.com/Paebbels/PicoBlaze-Library
 
-## Downloading the library with `git clone`
+### Downloading the library with `git clone`
 
 The following commands create a `/git/L_PicoBlaze/` folder and clone the repository onto your local computer's disk.
 
@@ -14,11 +14,13 @@ The following commands create a `/git/L_PicoBlaze/` folder and clone the reposit
 
     cd <GitRoot>
     mkdir -p lib/L_PicoBlaze/
+	cd lib/
 
 ##### Windows (PowerShell):
 
     cd <GitRoot>
     mkdir lib\L_PicoBlaze
+	cd lib\
 
 For **SSH protocol** use the URL `ssh://git@github.com:Paebbels/PicoBlaze-Library.git` or command
 line instruction:
@@ -33,6 +35,12 @@ line instruction:
 See the [Cloning a Repository](https://help.github.com/articles/cloning-a-repository/) for more details.
 
 
-## Download the library as a archive from GitHub
+### Download the library as a archive from GitHub
 
 You can also select a [zip-file][download] (latest 'master' branch) on the main page and download it.
+
+
+## See also
+
+ - [Download](Download)
+ - [Requirements](Requirements)
