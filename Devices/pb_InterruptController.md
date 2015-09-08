@@ -1,22 +1,21 @@
-#summary PicoBlaze InterruptController with up to 32 ports.
+# pb_InterruptController
 
-= pb`_`!InterruptController =
+This interrupt controller can handle up to 32 ports. All ports are arbitrated by a round-robin arbitration algorithm (`PoC.bus.Arbiter`). Each interrupt source can supply a interrupt message of 1 byte to the controller, which is latched until the particular interrupt is handled by the !PicoBlaze.
 
-[https://code.google.com/p/picoblaze-library/source/browse/vhdl/pb_InterruptController.vhdl Browse source code]
 
-This interrupt controller can handle up to 32 ports. All ports are arbitrated by a round-robin arbitration algorithm (PoC.bus.Arbiter). Each interrupt source can supply a interrupt message of 1 byte to the controller, which is latched until the particular interrupt is handled by the !PicoBlaze.
+## Registers
 
-== Registers ==
+               | 1 to 8 ports          | 9 to 16 ports
+    ==============================================================
+    Register 0 | Enable Inerrupts 8:1  | Enable Inerrupts 8:1
+    Register 1 | Disable Inerrupts 8:1 | Enable Inerrupts 16:9
+    Register 2 |                       | Disable Inerrupts 8:1
+    Register 3 |                       | Disable Inerrupts 16:9
 
-||            || 1 to 8 ports     || 9 to 16 ports || 17 to 24 ports || 25 to 32 ports ||
-|| Register 0 || Enable Inerrupts 8:1|| Enable Inerrupts 8:1||
-|| Register 1 || Disable Inerrupts 8:1|| Enable Inerrupts 16:9||
-|| Register 2 || || Disable Inerrupts 8:1 ||
-|| Register 3 || || Disable Inerrupts 16:9 ||
 
-== Dependencies ==
+## Dependencies
 
-<code language="vhdl">
+```VHDL
 library IEEE;
 use     IEEE.STD_LOGIC_1164.all;
 use     IEEE.NUMERIC_STD.all;
@@ -28,10 +27,12 @@ use     PoC.components.all;
     
 library L_PicoBlaze;
 use     L_PicoBlaze.pb.all;</code>
+```
 
-== Entity ==
 
-<code language="vhdl">
+## Entity
+
+```VHDL
 entity pb_InterruptController is
   generic (
     DEBUG             : BOOLEAN               := FALSE;
@@ -57,4 +58,5 @@ entity pb_InterruptController is
     Interrupt_Ack     : out STD_LOGIC_VECTOR(PORTS - 1 downto 0);
     Interrupt_Message : in  T_SLVV_8(PORTS - 1 downto 0)
   );
-end entity;</code>
+end entity;
+```

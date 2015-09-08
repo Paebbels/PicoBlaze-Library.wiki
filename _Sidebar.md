@@ -26,7 +26,7 @@
  - Wrappers:
 	- [UART](pb_UART_Wrapper)
  - Miscellaneous:
-	- [AddressDecoder](pb_addressdecoder)
+	- [AddressDecoder](pb_AddressDecoder)
  - ChipScope integration
 	- PicoBlaze Tracer
 	- UART ILA
@@ -35,9 +35,9 @@
 
  - [RegisterNames.psm](RegisterNames)
  - [Libraries](Libraries)
-	- [lib_Sleep_100MHz.psm](libSleep100MHz)
-	- [lib_Stack.psm](libStack)
-	- [lib_String.psm](libString)
+	- [lib_Sleep_xxxMHz.psm](lib_Sleep)
+	- [lib_Stack.psm](lib_Stack)
+	- [lib_String.psm](lib_String)
  - IO
  - Devices
 

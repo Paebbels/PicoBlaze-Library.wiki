@@ -1,21 +1,17 @@
-#summary A generic address decoder for PicoBlaze devices.
+# pb_AddressDecoder
 
-= pb`_`!AddressDecoder =
-
-[https://code.google.com/p/picoblaze-library/source/browse/vhdl/IO%20Adapter/pb_AddressDecoder.vhdl Browse Source Code]
-
-pb`_`!AddressDecoder is a generic address decoder for the !PicoBlaze. It decoder a
-given _PortID_ and _Strobe_ signal. If these signals match the values from the
-predefined data structure _ADDRESS_MAPPING_ a new set of strobes and addresses is
+pb_AddressDecoder is a generic address decoder for the PicoBlaze. It decoder a
+given `PortID` and `Strobe` signal. If these signals match the values from the
+predefined data structure `ADDRESS_MAPPING` a new set of strobes and addresses is
 emitted by the module. All signals needed for a write operation are registered for
 one cycle as described by Ken Chapman.
 
-As described [Package here], the _ADDRESS_MAPPING_ data structure defines a mapping
+As described [here](Package_PB), the `ADDRESS_MAPPING` data structure defines a mapping
 from global registers (PortIDs) to the device's internal registers.
 
-== Dependencies ==
+## Dependencies
 
-<code language=vhdl>
+```VHDL
 library IEEE;
 use     IEEE.STD_LOGIC_1164.all;
 use     IEEE.NUMERIC_STD.all;
@@ -26,10 +22,12 @@ use     PoC.vectors.all;
 use     PoC.io.all;
  
 library L_PicoBlaze;
-use     L_PicoBlaze.pb.all;</code>
-== Entity ==
+use     L_PicoBlaze.pb.all;
+```
 
-<code language=vhdl>
+## Entity Declaration
+
+```VHDL
 entity PicoBlaze_AddressDecoder is
   generic (
     ADDRESS_MAPPING         : T_PB_ADDRESS_MAPPING
@@ -50,4 +48,5 @@ entity PicoBlaze_AddressDecoder is
     Out_ReadAddress         : out  T_SLV_8;
     Out_Data                : out  T_SLV_8
   );
-end entity;</code>
+end entity;
+```
