@@ -1,9 +1,9 @@
 #### Navigation
 
  - [The PicoBlaze-Library](Home)
+ - [Download](Download)
  - [Dependencies](Requirements#dependencies)
  - [Requirements](Requirements#common-requirements)
- - [Download](Download)
  - [Integration](Integration)
  - [Change Log](Changes)
  - [License (Apache 2.0)](License)

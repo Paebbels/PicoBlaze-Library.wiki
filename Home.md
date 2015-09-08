@@ -1,6 +1,8 @@
+# The PicoBlaze-Library
+
 **The PicoBlaze-Library** `L_PicoBlaze` contains hardware modules as well as assembler routines.
 
-## Main features of the hardware components:
+## Main Features of the Hardware Components:
 
  - [auxiliary packages](Packages)
 	 - PicoBlaze related constants, records and types
@@ -24,7 +26,7 @@
 	 - Xilinx Dynamic Reconfiguration Port (DRP)
 	 - ...
 
-## Main features of the software stack:
+## Main Features of the Software Stack:
 
  - Core system
 	- predefined [register names](RegisterNames) and calling conventions

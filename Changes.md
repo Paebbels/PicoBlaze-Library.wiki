@@ -16,8 +16,3 @@ A complete list of changes can be seen in GitHub's [network view](https://github
 
 
 
-## See also
-
- - [Download](Download)
- - [Requirements](Requirements)
- - [Integration](Integration)
